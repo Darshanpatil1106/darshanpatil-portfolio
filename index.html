@@ -1,359 +1,389 @@
-<<<<<<< HEAD
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Darshan Patil - Data Analyst Portfolio">
-    <title>Darshan Patil | Data Analyst</title>
+    <meta name="description" content="Darshan Patil - Aspiring Data Analyst Portfolio">
+    <meta name="theme-color" content="#080f1e">
+    <title>Darshan Patil | Data Analyst Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<header>
+<header class="header">
     <a href="#home" class="logo">Darshan<span>.</span></a>
-    <nav>
+
+    <nav class="navbar">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
         <a href="#contact">Contact</a>
     </nav>
+
+    <a href="#contact" class="nav-btn">Let's Talk ↗</a>
 </header>
 
-<section class="hero" id="home">
+<main>
+
+<!-- HERO -->
+<section class="hero section-container" id="home">
+
     <div class="hero-content">
-        <p class="tagline">WELCOME TO MY PORTFOLIO</p>
+        <div class="availability">
+            <span class="status-dot"></span>
+            OPEN TO DATA ANALYST OPPORTUNITIES
+        </div>
+
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+
         <h1>Hi, I'm <span>Darshan Patil</span></h1>
+
         <h2>Aspiring Data Analyst</h2>
-        <p>
-            I transform raw data into meaningful insights.
-            Passionate about Python, SQL, Excel and Power BI.
-            I enjoy solving real-world problems through data.
+
+        <p class="hero-description">
+            I am a Computer Science Engineering graduate passionate
+            about Data Analytics and Business Intelligence.
+            I use Python, SQL, Excel and Power BI to transform
+            raw data into meaningful insights and business solutions.
         </p>
-        <div class="buttons">
-            <a href="#projects" class="btn">Explore Projects</a>
-            <a href="assets/resume.pdf" download class="btn outline">Download Resume</a>
-        </div>
-        <div class="social">
-            <a href="https://github.com/Darshanpatil1106" target="_blank">GitHub ↗</a>
-            <a href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
-            <a href="#contact">Contact Me</a>
-        </div>
-    </div>
 
-    <div class="profile">
-        <div class="circle">DP</div>
-        <div class="profile-card">📊 Data Analytics<br><small>Learn • Analyze • Improve</small></div>
-    </div>
-</section>
-
-<section class="section" id="about">
-    <p class="tagline">GET TO KNOW ME</p>
-    <h2>About <span>Me</span></h2>
-    <div class="card about">
-        Hello! I am Darshan Patil, a Computer Science Engineering
-        graduate from Sandip University, Nashik.
-
-        I am interested in Data Analytics and Business Intelligence.
-        I have knowledge of Python, SQL, Excel, Power BI and MySQL.
-        I enjoy learning new technologies and building practical
-        projects that solve real-world problems.
-    </div>
-</section>
-
-<section class="section" id="skills">
-    <p class="tagline">WHAT I KNOW</p>
-    <h2>Technical <span>Skills</span></h2>
-    <div class="grid skills">
-        <div class="card">🐍 <h3>Python</h3><p>Programming & Data Analysis</p></div>
-        <div class="card">🗄️ <h3>SQL</h3><p>Queries & Database</p></div>
-        <div class="card">📊 <h3>Power BI</h3><p>Dashboards & Visualization</p></div>
-        <div class="card">📈 <h3>Excel</h3><p>Data Analysis & Reports</p></div>
-        <div class="card">🐬 <h3>MySQL</h3><p>Database Management</p></div>
-        <div class="card">🤖 <h3>OpenCV & YOLO</h3><p>Computer Vision</p></div>
-        <div class="card">🌐 <h3>HTML & CSS</h3><p>Web Development</p></div>
-        <div class="card">⚙️ <h3>Streamlit</h3><p>Python Applications</p></div>
-    </div>
-</section>
-
-<section class="section" id="projects">
-    <p class="tagline">MY WORK</p>
-    <h2>Featured <span>Projects</span></h2>
-    <div class="grid projects">
-        <div class="card project">
-            <h3>🤖 AI Classroom Analytics</h3>
-            <p>
-                AI-based classroom people counting and analytics
-                system using Python, OpenCV and YOLO. Stores
-                classroom records using MySQL.
-            </p>
-            <div class="tags">Python · OpenCV · YOLO · MySQL · Power BI</div>
-            <a href="https://github.com/Darshanpatil1106/AI-Classroom-Analytics"
-               target="_blank">View Project on GitHub ↗</a>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+            <a href="assets/resume.pdf" class="btn btn-outline" download>
+                Download Resume ↓
+            </a>
         </div>
 
-        <div class="card project">
-            <h3>💼 Job Application Tracker</h3>
-            <p>
-                A Python-based dashboard to manage job applications,
-                company details, application status and interviews.
-            </p>
-            <div class="tags">Python · MySQL · Streamlit</div>
-            <a href="https://github.com/Darshanpatil1106/Job_Application_Tracker"
-               target="_blank">View Project on GitHub ↗</a>
+        <div class="social-links">
+            <a href="https://github.com/Darshanpatil1106" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="#contact">Email ↗</a>
         </div>
     </div>
+
+    <div class="hero-visual">
+        <div class="profile-glow"></div>
+
+        <div class="profile-circle">
+            <span>DP</span>
+        </div>
+
+        <div class="floating-card card-one">
+            <span>📊</span>
+            <div>
+                <strong>Data Analytics</strong>
+                <small>Insights & Visualization</small>
+            </div>
+        </div>
+
+        <div class="floating-card card-two">
+            <span>🐍</span>
+            <div>
+                <strong>Python & SQL</strong>
+                <small>Data Analysis</small>
+            </div>
+        </div>
+    </div>
+
 </section>
 
-<section class="section" id="education">
-    <p class="tagline">MY BACKGROUND</p>
-    <h2>My <span>Education</span></h2>
-    <div class="card education">
-        🎓
+<!-- ABOUT -->
+<section class="section-container section" id="about">
+    <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+        <p>Turning curiosity into insights through data.</p>
+    </div>
+
+    <div class="about-card">
+        <div class="about-icon">👨‍💻</div>
+
         <div>
+            <h3>Passionate About Data & Technology</h3>
+
+            <p>
+                Hello! I am Darshan Patil, a Computer Science Engineering
+                graduate from Sandip University, Nashik.
+            </p>
+
+            <p>
+                I am interested in Data Analytics and Business Intelligence.
+                I have knowledge of Python, SQL, Excel, Power BI and MySQL.
+                I enjoy exploring datasets, creating dashboards and finding
+                meaningful patterns in data.
+            </p>
+
+            <p>
+                My goal is to start my career as a Data Analyst and continuously
+                improve my technical and analytical skills by working on
+                real-world projects.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section-container section" id="skills">
+    <div class="section-heading">
+        <p class="eyebrow">MY TECHNICAL EXPERTISE</p>
+        <h2>Technical <span>Skills</span></h2>
+        <p>Tools and technologies I use to work with data.</p>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <div class="skill-icon">🐍</div>
+            <h3>Python</h3>
+            <p>Pandas, NumPy, Data Analysis</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <h3>SQL</h3>
+            <p>Joins, Subqueries, Queries</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">📊</div>
+            <h3>Power BI</h3>
+            <p>Dashboards, DAX, Visualization</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">📈</div>
+            <h3>Microsoft Excel</h3>
+            <p>Pivot Tables, VLOOKUP, Reports</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🐬</div>
+            <h3>MySQL</h3>
+            <p>Database Management, Queries</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🤖</div>
+            <h3>OpenCV & YOLO</h3>
+            <p>Computer Vision, Object Detection</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML & CSS</h3>
+            <p>Web Development</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>Streamlit</h3>
+            <p>Interactive Python Applications</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section-container section" id="projects">
+    <div class="section-heading">
+        <p class="eyebrow">WHAT I HAVE BUILT</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p>Practical projects showcasing my technical and analytical skills.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+            <div class="project-top">
+                <span class="project-icon">🤖</span>
+                <span class="project-label">AI + DATA ANALYTICS</span>
+            </div>
+
+            <h3>AI Classroom Analytics</h3>
+
+            <p>
+                Developed an AI-based classroom people counting and
+                analytics system using Python, OpenCV and YOLO.
+                Stores historical classroom records in MySQL and
+                supports occupancy and attendance analysis.
+            </p>
+
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>OpenCV</span>
+                <span>YOLO</span>
+                <span>MySQL</span>
+                <span>Power BI</span>
+            </div>
+
+            <a href="https://github.com/Darshanpatil1106/AI-Classroom-Analytics"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+                View on GitHub ↗
+            </a>
+        </article>
+
+        <article class="project-card">
+            <div class="project-top">
+                <span class="project-icon">💼</span>
+                <span class="project-label">PYTHON APPLICATION</span>
+            </div>
+
+            <h3>Job Application Tracker</h3>
+
+            <p>
+                A Python-based application designed to manage job
+                applications, company details, salary information,
+                application status and interview schedules through
+                a centralized dashboard.
+            </p>
+
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>MySQL</span>
+                <span>Streamlit</span>
+                <span>Data Visualization</span>
+            </div>
+
+            <a href="https://github.com/Darshanpatil1106/Job_Application_Tracker"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+                View on GitHub ↗
+            </a>
+        </article>
+
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section-container section" id="education">
+    <div class="section-heading">
+        <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+        <h2>My <span>Education</span></h2>
+        <p>Building a strong foundation in technology.</p>
+    </div>
+
+    <div class="education-card">
+        <div class="education-icon">🎓</div>
+
+        <div>
+            <span class="education-label">GRADUATION</span>
             <h3>B.Tech - Computer Science Engineering</h3>
             <p>Sandip University, Nashik</p>
-            <small>Graduated</small>
+            <small>Recently Completed</small>
         </div>
     </div>
 </section>
 
-<section class="section" id="resume">
-    <div class="card resume">
-        <p class="tagline">MY RESUME</p>
-        <h2>Want to know more about me?</h2>
-        <p>Download my resume to explore my education, skills and projects.</p>
-        <a href="assets/resume.pdf" download class="btn">Download Resume ↓</a>
+<!-- CERTIFICATES -->
+<section class="section-container section" id="certificates">
+    <div class="section-heading">
+        <p class="eyebrow">CONTINUOUS LEARNING</p>
+        <h2>My <span>Certificates</span></h2>
+        <p>Certifications and learning achievements.</p>
+    </div>
+
+    <div class="certificate-grid">
+
+        <div class="certificate-card">
+            <span>🐍</span>
+            <h3>Python Programming</h3>
+            <p>Python Programming Certificate</p>
+        </div>
+
+        <div class="certificate-card">
+            <span>🗄️</span>
+            <h3>SQL</h3>
+            <p>SQL and Database Certificate</p>
+        </div>
+
+        <div class="certificate-card">
+            <span>📊</span>
+            <h3>Data Analytics</h3>
+            <p>Data Analytics Certificate</p>
+        </div>
+
     </div>
 </section>
 
-<section class="section" id="contact">
-    <p class="tagline">LET'S CONNECT</p>
-    <h2>Contact <span>Me</span></h2>
-    <div class="card contact">
-        <p>Interested in working together? Let's connect!</p>
-        <a href="mailto:darshanpatil2604@gmail.com">✉ darshanpatil2604@gmail.com</a>
-        <a href="https://github.com/Darshanpatil1106" target="_blank">GitHub Profile</a>
-        <a href="https://www.linkedin.com/" target="_blank">LinkedIn Profile</a>
+<!-- RESUME -->
+<section class="section-container section" id="resume">
+    <div class="resume-box">
+        <p class="eyebrow">LET'S EXPLORE MY PROFILE</p>
+        <h2>Interested in my <span>Resume?</span></h2>
+        <p>
+            Explore my education, technical skills, projects
+            and professional background.
+        </p>
+        <a href="assets/resume.pdf" class="btn btn-primary" download>
+            Download My Resume ↓
+        </a>
     </div>
 </section>
 
-<footer>
-    <p>© 2026 Darshan Patil | Built with HTML & CSS</p>
-    <p>Learning Today • Growing Tomorrow</p>
+<!-- CONTACT -->
+<section class="section-container section" id="contact">
+    <div class="section-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Let's <span>Connect</span></h2>
+        <p>Open to opportunities, collaboration and learning.</p>
+    </div>
+
+    <div class="contact-card">
+        <div class="contact-item">
+            <span>✉️</span>
+            <div>
+                <small>EMAIL</small>
+                <a href="mailto:darshanpatil2604@gmail.com">
+                    darshanpatil2604@gmail.com
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <span>📍</span>
+            <div>
+                <small>LOCATION</small>
+                <p>Pune, Maharashtra, India</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <span>💻</span>
+            <div>
+                <small>GITHUB</small>
+                <a href="https://github.com/Darshanpatil1106"
+                   target="_blank" rel="noopener noreferrer">
+                    github.com/Darshanpatil1106 ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <span>🔗</span>
+            <div>
+                <small>LINKEDIN</small>
+                <a href="https://www.linkedin.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Connect on LinkedIn ↗
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo">Darshan<span>.</span></a>
+    <p>Designed & Built by Darshan Patil</p>
+    <p>© 2026 All Rights Reserved.</p>
 </footer>
 
 </body>
 </html>
-=======
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Darshan Patil | Data Analyst Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- NAVIGATION BAR -->
-    <nav>
-        <h2>Darshan Patil</h2>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <!-- HOME SECTION -->
-    <section id="home">
-
-        <h1>Hello, I'm Darshan Patil</h1>
-
-        <h2>Aspiring Data Analyst</h2>
-
-        <p>
-            I am a Computer Science Engineering graduate.
-            I have knowledge of Python, SQL, Excel and Power BI.
-            I enjoy working with data and finding useful insights.
-        </p>
-
-        <a href="#contact">
-            <button>Contact Me</button>
-        </a>
-
-        <!-- DOWNLOAD RESUME BUTTON -->
-        <a href="assets/resume.pdf" download>
-            <button>Download Resume</button>
-        </a>
-
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section id="about">
-        <h1>About Me</h1>
-
-        <p>
-            I recently completed my B.Tech in Computer Science
-            Engineering from Sandip University, Nashik.
-
-            I am interested in Data Analytics and Business Intelligence.
-            My goal is to become a skilled Data Analyst.
-        </p>
-    </section>
-
-    <!-- SKILLS SECTION -->
-    <section id="skills">
-        <h1>My Technical Skills</h1>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <h2>Python</h2>
-                <p>Data Analysis, Pandas, NumPy</p>
-            </div>
-
-            <div class="skill-card">
-                <h2>SQL</h2>
-                <p>Joins, Subqueries, Queries</p>
-            </div>
-
-            <div class="skill-card">
-                <h2>Excel</h2>
-                <p>VLOOKUP, Pivot Tables, Charts</p>
-            </div>
-
-            <div class="skill-card">
-                <h2>Power BI</h2>
-                <p>Dashboard, DAX, Data Visualization</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects">
-        <h1>My Projects</h1>
-
-        <div class="projects-container">
-
-            <div class="project-card">
-                <h2>AI Classroom Analytics</h2>
-
-                <p>
-                    Developed an AI-based classroom people
-                    counting and analytics system.
-                </p>
-
-                <p>
-                    Technologies: Python, OpenCV, YOLO,
-                    MySQL, Power BI
-                </p>
-
-                <a href="https://github.com/Darshanpatil1106/AI-Classroom-Analytics"
-                   target="_blank">
-                    View Project
-                </a>
-            </div>
-
-            <div class="project-card">
-                <h2>Job Application Tracker</h2>
-
-                <p>
-                    A system to manage job applications,
-                    company details and interview status.
-                </p>
-
-                <p>
-                    Technologies: Python, MySQL, Streamlit
-                </p>
-
-                <a href="#" target="_blank">
-                    View Project
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- EDUCATION SECTION -->
-    <section id="education">
-        <h1>My Education</h1>
-
-        <div class="education-container">
-
-            <div class="education-card">
-                <h2>B.Tech - Computer Science Engineering</h2>
-                <p>Sandip University, Nashik</p>
-                <p>Recently Completed</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- CERTIFICATES SECTION -->
-    <section id="certificates">
-        <h1>My Certificates</h1>
-
-        <div class="certificates-container">
-
-            <div class="certificate-card">
-                <h2>Python</h2>
-                <p>Python Programming</p>
-            </div>
-
-            <div class="certificate-card">
-                <h2>SQL</h2>
-                <p>SQL and Database</p>
-            </div>
-
-            <div class="certificate-card">
-                <h2>Data Analytics</h2>
-                <p>Data Analytics Certificate</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact">
-        <h1>Contact Me</h1>
-
-        <p>Email: YOUR_EMAIL_ADDRESS</p>
-
-        <p>Location: Pune, Maharashtra</p>
-
-        <p>
-            GitHub:
-            <a href="https://github.com/Darshanpatil1106"
-               target="_blank">
-                My GitHub
-            </a>
-        </p>
-
-        <p>
-            LinkedIn:
-            <a href="YOUR_LINKEDIN_URL" target="_blank">
-                My LinkedIn Profile
-            </a>
-        </p>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Darshan Patil | Data Analyst Portfolio</p>
-    </footer>
-
-</body>
-</html>
->>>>>>> 2b5b7546a3994ed2cea1670e1c48ecacbd2680cd
